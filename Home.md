@@ -5,6 +5,8 @@ Stack environment: JIRA, TestGear, ChromeDeveloperTools.
 
 [Bug- Wrong language](https://github.com/iuriimqa/QAbanking/wiki/Bug-%E2%80%90-wrong-language)
 
+[Bug- Payment details not open](https://github.com/iuriimqa/QAbanking/wiki/Bug-%E2%80%90-Payment-doesn't-open)
+
 
 
 This is short decomposition of the project:
