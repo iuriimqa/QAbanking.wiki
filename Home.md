@@ -7,6 +7,8 @@ Stack environment: JIRA, TestGear, ChromeDeveloperTools.
 
 [Bug- Payment details not open](https://github.com/iuriimqa/QAbanking/wiki/Bug-%E2%80%90-Payment-doesn't-open)
 
+[Bug- Message for client don't open](https://github.com/iuriimqa/QAbanking/wiki/Bug-%E2%80%90-Message-not-found)
+
 
 
 This is short decomposition of the project:
