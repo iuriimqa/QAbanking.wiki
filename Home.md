@@ -3,6 +3,8 @@ Stack environment: JIRA, TestGear, ChromeDeveloperTools.
 
 [Decomposition Full version](https://github.com/iuriimqa/QAbanking/wiki/Full-Decomposition)
 
+[Pozitive case - Payments](https://github.com/iuriimqa/QAbanking/wiki/Positive-Test%E2%80%90case-Payments)
+
 [Bug- Wrong language](https://github.com/iuriimqa/QAbanking/wiki/Bug-%E2%80%90-wrong-language)
 
 [Bug- Payment details not open](https://github.com/iuriimqa/QAbanking/wiki/Bug-%E2%80%90-Payment-doesn't-open)
